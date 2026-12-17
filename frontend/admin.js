@@ -1,4 +1,4 @@
-const API_URL = "https://talentlensal-ox76.onrender.com/admin-login";
+const API_URL = "https://talentlensai-ox76.onrender.com";
 
 // Check Admin Login
 async function checkAdminLogin() {

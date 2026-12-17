@@ -38,7 +38,7 @@ async function uploadResume() {
         message.style.color = "blue";
 
         const response = await fetch(
-            "https://talentlensal-ox76.onrender.com/analyze",
+            "https://talentlensai-ox76.onrender.com",
             {
                 method: "POST",
                 body: formData
