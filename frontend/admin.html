@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TalentLens AI - Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2>TalentLens AI</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="admin.html">Admin Dashboard</a>
+        </div>
+    </nav>
+
+    <!-- Dashboard Heading -->
+    <section class="hero">
+        <h1>Admin Dashboard</h1>
+        <p>Monitor Resume Analysis Activities</p>
+    </section>
+
+    <!-- Dashboard Content -->
+    <section class="history-section">
+
+        <h2>Analysis Overview</h2>
+
+        <!-- Statistics -->
+        <div class="dashboard">
+
+            <div class="dashboard-card">
+                <h4>Total Analyses</h4>
+                <h2 id="totalAnalyses">0</h2>
+            </div>
+
+            <div class="dashboard-card">
+                <h4>Total Skills Detected</h4>
+                <h2 id="totalDetectedSkills">0</h2>
+            </div>
+
+            <div class="dashboard-card">
+                <h4>Most Recommended Role</h4>
+                <h2 id="popularRole">-</h2>
+            </div>
+
+        </div>
+
+        <!-- Analysis History -->
+        <h2>Recent Analysis Records</h2>
+
+        <div id="adminHistory">
+            <p>No records available.</p>
+        </div>
+
+        <!-- Admin Actions -->
+        <div class="admin-actions">
+
+            <button
+                class="primary-btn"
+                onclick="clearHistory()">
+                Clear Analysis History
+            </button>
+
+            <button
+                class="primary-btn"
+                onclick="logoutAdmin()">
+                Logout
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 TalentLens AI. All Rights Reserved.</p>
+    </footer>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>

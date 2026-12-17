@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentLens AI - Resume Intelligence</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>TalentLens AI</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#upload">Analyze</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>Discover Your Career Potential</h1>
+        <h2>AI-Powered Career Intelligence</h2>
+        <p>Upload your resume and explore your career opportunities.</p>
+        <a href="#upload" class="primary-btn">Get Started</a>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About TalentLens AI</h2>
+        <p>
+            TalentLens AI helps students understand their skills,
+            explore suitable career paths and identify skill gaps.
+        </p>
+    </section>
+
+    <section id="features" class="features">
+        <h2>Our Features</h2>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>Resume Analysis</h3>
+                <p>Extract information from your resume.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Skill Detection</h3>
+                <p>Identify skills mentioned in your resume.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Job Recommendations</h3>
+                <p>Explore suitable job roles.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Skill Gap Analysis</h3>
+                <p>Find skills you can improve.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="upload" class="upload-section">
+        <h2>Analyze Your Resume</h2>
+        <p>Select your resume in PDF format.</p>
+
+        <input type="file" id="resume" accept=".pdf,application/pdf">
+
+        <button class="primary-btn" id="analyzeBtn"
+            onclick="uploadResume()">
+            Analyze Resume
+        </button>
+
+        <p id="message"></p>
+    </section>
+
+    <section id="result" class="result-box" hidden>
+
+        <h2>Resume Analysis Result</h2>
+
+        <p id="fileName"></p>
+        <p id="charCount"></p>
+
+        <div class="dashboard">
+
+            <div class="dashboard-card">
+                <h4>Total Skills</h4>
+                <h2 id="totalSkills">0</h2>
+            </div>
+
+            <div class="dashboard-card">
+                <h4>Best Matching Role</h4>
+                <h2 id="bestRole">-</h2>
+            </div>
+
+            <div class="dashboard-card">
+                <h4>Best Match Score</h4>
+                <h2 id="bestScore">0%</h2>
+            </div>
+
+        </div>
+
+        <div class="improvement-box">
+            <h3>Skills to Improve</h3>
+            <div id="improveSkills"></div>
+        </div>
+
+        <h3>Detected Skills</h3>
+        <div id="skills"></div>
+
+        <h3>Recommended Job Roles</h3>
+        <div id="jobs"></div>
+
+        <button class="primary-btn" id="downloadBtn"
+            onclick="downloadReport()">
+            Download Analysis Report
+        </button>
+
+        <div class="suggestion-box">
+            <h3>Resume Improvement Suggestions</h3>
+            <ul id="suggestions"></ul>
+        </div>
+
+        <details>
+            <summary>View Extracted Resume Text</summary>
+            <pre id="resumeText"></pre>
+        </details>
+
+    </section>
+
+    <!-- Resume Analysis History -->
+    <section class="history-section">
+        <h2>Resume Analysis History</h2>
+
+        <div id="historyList">
+            <p>No analysis history yet.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 TalentLens AI. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
