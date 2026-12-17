@@ -12,7 +12,7 @@ loginForm.addEventListener("submit", async function(event) {
 
     try {
         const response = await fetch(
-            "http://127.0.0.1:5000/admin-login",
+            "https://talentlensal-ox76.onrender.com/admin-login",
             {
                 method: "POST",
                 headers: {
